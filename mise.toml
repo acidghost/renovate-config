@@ -3,4 +3,4 @@ minimum_release_age = "7d"
 
 [tools]
 biome = "2.6.9"
-node = "26.13.1"
+node = "26.14.0"
