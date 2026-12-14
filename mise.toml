@@ -2,5 +2,5 @@
 minimum_release_age = "7d"
 
 [tools]
-biome = "2.6.9"
+biome = "2.6.10"
 node = "26.14.0"
